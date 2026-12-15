@@ -83,7 +83,7 @@ jobs:
     continue-on-error: ${{ inputs.report-only }}
     steps:
       - name: Exercise the preview API from its schema
-        uses: schemathesis/action@806cace2053cbbac93188e1281ff7da415643160 # v3
+        uses: schemathesis/action@0ae0aafe768ff69cb62fe19d470761981d651466 # v3
         with:
           schema: ${{ inputs.schema-url }}
           base-url: ${{ inputs.base-url }}
